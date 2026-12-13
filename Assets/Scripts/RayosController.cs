@@ -7,7 +7,7 @@ public class RayosController : MonoBehaviour
     [SerializeField] private float alcanceInteracción;
     [SerializeField] GameObject bulletPrefab;
     [SerializeField] private float ShootForce;
-
+    [SerializeField] private GameObject pared;
     PlayerInput Input;
 
     ControllerJugador Jugador;
@@ -60,6 +60,12 @@ public class RayosController : MonoBehaviour
                 Jugador.FinalPartida++;
             }
 
+            if (hit.collider.gameObject.tag == "CastañasElegido")
+            {
+                Destroy(hit.collider.gameObject);
+                Jugador.FinalPartida++;
+                Destroy(pared);
+            }
         }
         
     }

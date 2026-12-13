@@ -10,6 +10,7 @@ public class ControllerJugador : MonoBehaviour
     [SerializeField] private Camera camara;
     [SerializeField] private GameObject ojo;
     [SerializeField] private GameObject Win;
+    [SerializeField] private GameObject pared;
 
     [Header("Movimiento")]
     [SerializeField] private float velocidad;
@@ -157,6 +158,14 @@ public class ControllerJugador : MonoBehaviour
         if(hit.gameObject.tag == "Castañas")
         {
             Destroy(hit.gameObject);
+            FinalPartida++;
+        }
+
+        if (hit.gameObject.tag == "CastañasElegido")
+        {
+            Destroy(hit.gameObject);
+            FinalPartida++;
+            Destroy(pared);
         }
     }
 

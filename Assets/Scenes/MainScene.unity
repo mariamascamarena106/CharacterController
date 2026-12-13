@@ -2217,7 +2217,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 615202732982531026, guid: 7b56642ba64919b4b9bf259f072fd9ce, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -21.407967
+      value: -19.94
       objectReference: {fileID: 0}
     - target: {fileID: 615202732982531026, guid: 7b56642ba64919b4b9bf259f072fd9ce, type: 3}
       propertyPath: m_LocalPosition.y
@@ -7314,8 +7314,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5267626050030185273, guid: 7f2140d4ff7f3e54bb7fe1a10829173b, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6483646595894766006, guid: 7f2140d4ff7f3e54bb7fe1a10829173b, type: 3}
       propertyPath: m_Name
+      value: "Casta\xF1asElegido"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6483646595894766006, guid: 7f2140d4ff7f3e54bb7fe1a10829173b, type: 3}
+      propertyPath: m_TagString
       value: "Casta\xF1asElegido"
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -8450,6 +8458,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 615202732982531026, guid: 7b56642ba64919b4b9bf259f072fd9ce, type: 3}
   m_PrefabInstance: {fileID: 1362692144}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1823946861 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3965313040214169168, guid: 7b56642ba64919b4b9bf259f072fd9ce, type: 3}
+  m_PrefabInstance: {fileID: 1560593042}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1823946862 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 615202732982531026, guid: 7b56642ba64919b4b9bf259f072fd9ce, type: 3}
@@ -8816,8 +8829,9 @@ MonoBehaviour:
   camara: {fileID: 330585545}
   ojo: {fileID: 1339490513}
   Win: {fileID: 1213171576}
-  velocidad: 5
-  alturaSalto: 1.5
+  pared: {fileID: 1823946861}
+  velocidad: 6
+  alturaSalto: 2.3
   gravedad: -20
   sensibilidadMouse: 0.12
   suavizado: 10
@@ -8840,6 +8854,7 @@ MonoBehaviour:
   "alcanceInteracci\xF3n": 5
   bulletPrefab: {fileID: 4369721959546850939, guid: a0b863d216b57084991517c5cd3d82a8, type: 3}
   ShootForce: 5
+  pared: {fileID: 1823946861}
 --- !u!4 &1891123427 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 615202732982531026, guid: 7b56642ba64919b4b9bf259f072fd9ce, type: 3}
@@ -9941,7 +9956,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 190255896774352489, guid: 7abda760acbc61f40aa9d24ee1495925, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -36.310936
+      value: -34.49
       objectReference: {fileID: 0}
     - target: {fileID: 190255896774352489, guid: 7abda760acbc61f40aa9d24ee1495925, type: 3}
       propertyPath: m_LocalPosition.y
