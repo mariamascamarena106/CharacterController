@@ -10,6 +10,7 @@ public class RayosController : MonoBehaviour
 
     PlayerInput Input;
 
+    ControllerJugador Jugador;
     InputAction disparar;
     InputAction interactuar;
 
@@ -20,7 +21,7 @@ public class RayosController : MonoBehaviour
         disparar = Input.actions["Shoot"];
         interactuar = Input.actions["Interact"];
 
-
+        Jugador = GetComponent<ControllerJugador>();
     }
 
     // Update is called once per frame
@@ -48,7 +49,7 @@ public class RayosController : MonoBehaviour
 
         bullet.GetComponent<Rigidbody>().AddForce(rayo.direction * ShootForce, ForceMode.Impulse);
 
-        /*
+        
         RaycastHit hit;
         if (Physics.Raycast(rayo, out hit, alcanceInteracción))
         {
@@ -56,10 +57,11 @@ public class RayosController : MonoBehaviour
             if (hit.collider.gameObject.tag == ("Castañas"))
             {
                 Destroy(hit.collider.gameObject);
+                Jugador.FinalPartida++;
             }
 
         }
-        */
+        
     }
 
 

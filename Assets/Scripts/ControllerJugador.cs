@@ -9,6 +9,7 @@ public class ControllerJugador : MonoBehaviour
     [SerializeField] private GameObject modelo;
     [SerializeField] private Camera camara;
     [SerializeField] private GameObject ojo;
+    [SerializeField] private GameObject Win;
 
     [Header("Movimiento")]
     [SerializeField] private float velocidad;
@@ -24,6 +25,8 @@ public class ControllerJugador : MonoBehaviour
 
     private float VelocidadVertical;
     private float inclinacion;
+
+    [SerializeField] public int FinalPartida = 0;
 
     private bool primeraPers = false;
 
@@ -42,6 +45,7 @@ public class ControllerJugador : MonoBehaviour
     void Start()
     {
      
+        Win.SetActive(false);
         controlador = GetComponent<CharacterController>();
         input = GetComponent<PlayerInput>();
 
@@ -70,6 +74,12 @@ public class ControllerJugador : MonoBehaviour
         GirarCamara();
         MoverPersonaje();
         ActualilzarCamara();
+
+        if(FinalPartida == 10)
+        {
+            Win.SetActive(true);
+            Vector3 velocidad = Vector3.zero;
+        }
 
     }
 
